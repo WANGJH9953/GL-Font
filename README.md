@@ -1,2 +1,2 @@
-# CATN: A Context-Aggregated Transformer Network for Blind Image Inpainting.
+# GL-Font: Glyph-Aware Learning for Few-Shot Square-Shaped Font Generation.
 The code is available soon.
